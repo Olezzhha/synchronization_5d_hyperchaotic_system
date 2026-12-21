@@ -1,0 +1,1 @@
+# Olezzhha-synchronization_5d_hyperchaotic_system
